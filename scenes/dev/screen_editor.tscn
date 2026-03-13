@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://dxnqfv0sgn5c2"]
+
+[ext_resource type="Script" uid="uid://cj4cpfekfxebd" path="res://scripts/dev/screen_editor.gd" id="1_script"]
+
+[node name="ScreenEditor" type="Control" unique_id=415898592]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1870110348]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.06, 0.08, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="." unique_id=969118465]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="TitleLabel" type="Label" parent="TopBar" unique_id=452292843]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "  SCREEN LAYOUT EDITOR"
+vertical_alignment = 1
+
+[node name="HSplit" type="HSplitContainer" parent="." unique_id=1551809083]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+split_offsets = PackedInt32Array(200)
+split_offset = 200
+
+[node name="LeftPanel" type="VBoxContainer" parent="HSplit" unique_id=355668991]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="ScreenHeader" type="Label" parent="HSplit/LeftPanel" unique_id=1050455483]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "SCREENS"
+
+[node name="ScreenList" type="ItemList" parent="HSplit/LeftPanel" unique_id=665060599]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NodeHeader" type="Label" parent="HSplit/LeftPanel" unique_id=158301628]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "NODES (click to select)"
+
+[node name="NodeList" type="ItemList" parent="HSplit/LeftPanel" unique_id=1323850337]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HelpPanel" type="PanelContainer" parent="HSplit/LeftPanel" unique_id=1546013595]
+layout_mode = 2
+
+[node name="HelpLabel" type="Label" parent="HSplit/LeftPanel/HelpPanel" unique_id=578402359]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "KEYBOARD CONTROLS
+Arrow       move 1px
+Shift+Arrow move 10px
+Ctrl+Arrow  resize 5px
+Ctrl+Shift  resize 20px
+Drag body   move
+Drag corner resize"
+
+[node name="CenterPanel" type="VBoxContainer" parent="HSplit" unique_id=218244228]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PreviewLabel" type="Label" parent="HSplit/CenterPanel" unique_id=894492584]
+modulate = Color(0.75, 0.75, 0.75, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Preview (1280x720) — select node from list, then drag or use keyboard"
+horizontal_alignment = 1
+
+[node name="ViewportContainer" type="SubViewportContainer" parent="HSplit/CenterPanel" unique_id=554129233]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SubViewport" type="SubViewport" parent="HSplit/CenterPanel/ViewportContainer" unique_id=1888666422]
+handle_input_locally = false
+size = Vector2i(1280, 720)
+render_target_update_mode = 4
+
+[node name="BottomBar" type="HBoxContainer" parent="." unique_id=473150901]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="BackButton" type="Button" parent="BottomBar" unique_id=744198072]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+text = "<- Developer Hub"
+
+[node name="StatusLabel" type="Label" parent="BottomBar" unique_id=1485161469]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 12
+text = "Ready"
+vertical_alignment = 1
+
+[node name="PosLabel" type="Label" parent="BottomBar" unique_id=248027899]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ResetButton" type="Button" parent="BottomBar" unique_id=314453921]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Reset"
+
+[node name="SaveButton" type="Button" parent="BottomBar" unique_id=1429984763]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Save"

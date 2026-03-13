@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://victory_screen"]
+
+[ext_resource type="Script" path="res://scripts/hub/victory_screen.gd" id="1_script"]
+
+[node name="VictoryScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.1, 0.05, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 200.0
+offset_right = 900.0
+offset_bottom = 560.0
+alignment = 1
+theme_override_constants/separation = 24
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "VICTORY"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+
+[node name="ReturnButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Return to Hub"

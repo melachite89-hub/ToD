@@ -1,0 +1,141 @@
+[gd_scene load_steps=2 format=3 uid="uid://unit_editor"]
+
+[ext_resource type="Script" path="res://scripts/dev/unit_editor.gd" id="1_script"]
+
+[node name="UnitEditor" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.06, 0.06, 0.08, 1.0)
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 44.0
+
+[node name="TitleLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "  🗡  UNIT MODEL EDITOR"
+theme_override_font_sizes/font_size = 16
+vertical_alignment = 1
+
+[node name="HSplit" type="HSplitContainer" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 44.0
+offset_right = 1280.0
+offset_bottom = 676.0
+split_offset = 180
+
+[node name="LeftPanel" type="VBoxContainer" parent="HSplit"]
+custom_minimum_size = Vector2(180, 0)
+
+[node name="UnitHeader" type="Label" parent="HSplit/LeftPanel"]
+layout_mode = 2
+text = "Units"
+theme_override_font_sizes/font_size = 14
+
+[node name="UnitList" type="ItemList" parent="HSplit/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CenterPanel" type="VBoxContainer" parent="HSplit"]
+size_flags_horizontal = 3
+
+[node name="ViewportLabel" type="Label" parent="HSplit/CenterPanel"]
+layout_mode = 2
+text = "3D Preview  (drag to rotate)"
+horizontal_alignment = 1
+
+[node name="ViewportContainer" type="SubViewportContainer" parent="HSplit/CenterPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="HSplit/CenterPanel/ViewportContainer"]
+size = Vector2i(640, 560)
+
+[node name="Camera3D" type="Camera3D" parent="HSplit/CenterPanel/ViewportContainer/SubViewport"]
+position = Vector3(0, 1.2, 3.0)
+rotation_degrees = Vector3(-10, 0, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="HSplit/CenterPanel/ViewportContainer/SubViewport"]
+rotation_degrees = Vector3(-45, 30, 0)
+
+[node name="RightPanel" type="VBoxContainer" parent="HSplit"]
+custom_minimum_size = Vector2(380, 0)
+
+[node name="TabContainer" type="TabContainer" parent="HSplit/RightPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Animations" type="VBoxContainer" parent="HSplit/RightPanel/TabContainer"]
+layout_mode = 2
+
+[node name="AnimHeader" type="Label" parent="HSplit/RightPanel/TabContainer/Animations"]
+layout_mode = 2
+text = "Map animation names to game actions"
+modulate = Color(0.7, 0.7, 0.7, 1.0)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplit/RightPanel/TabContainer/Animations"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AnimList" type="VBoxContainer" parent="HSplit/RightPanel/TabContainer/Animations/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Weapons" type="VBoxContainer" parent="HSplit/RightPanel/TabContainer"]
+layout_mode = 2
+
+[node name="WeaponHeader" type="Label" parent="HSplit/RightPanel/TabContainer/Weapons"]
+layout_mode = 2
+text = "Set bone attachment per weapon"
+modulate = Color(0.7, 0.7, 0.7, 1.0)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplit/RightPanel/TabContainer/Weapons"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="WeaponList" type="VBoxContainer" parent="HSplit/RightPanel/TabContainer/Weapons/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BottomBar" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 676.0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="BackButton" type="Button" parent="BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 0)
+text = "← Developer Hub"
+
+[node name="StatusLabel" type="Label" parent="BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ready"
+vertical_alignment = 1
+
+[node name="PreviewButton" type="Button" parent="BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 0)
+text = "▶ Preview Idle"
+
+[node name="SaveButton" type="Button" parent="BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 0)
+text = "💾 Save"

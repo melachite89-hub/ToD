@@ -1,0 +1,166 @@
+[gd_scene load_steps=2 format=3 uid="uid://developer_hub"]
+
+[ext_resource type="Script" path="res://scripts/dev/developer_hub.gd" id="1_script"]
+
+[node name="DeveloperHub" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.05, 0.08, 1.0)
+
+[node name="TitleLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 14.0
+offset_right = 900.0
+offset_bottom = 44.0
+text = "⚙  DEVELOPER TOOLS"
+theme_override_font_sizes/font_size = 22
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1080.0
+offset_top = 10.0
+offset_right = 1260.0
+offset_bottom = 46.0
+text = "← Back to Launch"
+
+[node name="UnitEditorCard" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 100.0
+offset_right = 400.0
+offset_bottom = 340.0
+
+[node name="VBox" type="VBoxContainer" parent="UnitEditorCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="Label" parent="UnitEditorCard/VBox"]
+layout_mode = 2
+text = "🗡"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 52
+
+[node name="Title" type="Label" parent="UnitEditorCard/VBox"]
+layout_mode = 2
+text = "Unit Model Editor"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="Desc" type="Label" parent="UnitEditorCard/VBox"]
+layout_mode = 2
+text = "Set animations, attach\nweapons to bones"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OpenButton" type="Button" parent="UnitEditorCard/VBox"]
+layout_mode = 2
+text = "Open"
+
+[node name="RoomEditorCard" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 100.0
+offset_right = 800.0
+offset_bottom = 340.0
+
+[node name="VBox" type="VBoxContainer" parent="RoomEditorCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="Label" parent="RoomEditorCard/VBox"]
+layout_mode = 2
+text = "🏰"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 52
+
+[node name="Title" type="Label" parent="RoomEditorCard/VBox"]
+layout_mode = 2
+text = "Room Editor"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="Desc" type="Label" parent="RoomEditorCard/VBox"]
+layout_mode = 2
+text = "Place models, set\nroom boundaries"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OpenButton" type="Button" parent="RoomEditorCard/VBox"]
+layout_mode = 2
+text = "Open"
+
+[node name="ScreenEditorCard" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 100.0
+offset_right = 1200.0
+offset_bottom = 340.0
+
+[node name="VBox" type="VBoxContainer" parent="ScreenEditorCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="Label" parent="ScreenEditorCard/VBox"]
+layout_mode = 2
+text = "🖥"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 52
+
+[node name="Title" type="Label" parent="ScreenEditorCard/VBox"]
+layout_mode = 2
+text = "Screen Layout Editor"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="Desc" type="Label" parent="ScreenEditorCard/VBox"]
+layout_mode = 2
+text = "Move buttons on hub,\nnode map and other screens"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OpenButton" type="Button" parent="ScreenEditorCard/VBox"]
+layout_mode = 2
+text = "Open"
+
+[node name="NodeMapEditorCard" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 380.0
+offset_right = 600.0
+offset_bottom = 620.0
+
+[node name="VBox" type="VBoxContainer" parent="NodeMapEditorCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Icon" type="Label" parent="NodeMapEditorCard/VBox"]
+layout_mode = 2
+text = "🗺"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 52
+
+[node name="Title" type="Label" parent="NodeMapEditorCard/VBox"]
+layout_mode = 2
+text = "Node Map Editor"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="Desc" type="Label" parent="NodeMapEditorCard/VBox"]
+layout_mode = 2
+text = "Place floor tiles,\nset node slot positions"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OpenButton" type="Button" parent="NodeMapEditorCard/VBox"]
+layout_mode = 2
+text = "Open"

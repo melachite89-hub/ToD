@@ -1,0 +1,143 @@
+[gd_scene load_steps=3 format=3 uid="uid://hub_screen"]
+
+[ext_resource type="Script" path="res://scripts/hub/hub.gd" id="1_hub"]
+[ext_resource type="Texture2D" path="res://assets/ui/cavern/cavern_hub.png" id="2_bg"]
+
+[node name="HubScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hub")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+stretch_mode = 6
+
+[node name="AltarZone" type="Button" parent="."]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 420.0
+offset_right = 720.0
+offset_bottom = 640.0
+flat = true
+text = ""
+
+[node name="MerchantZone" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 280.0
+offset_right = 280.0
+offset_bottom = 520.0
+flat = true
+text = ""
+
+[node name="BarracksZone" type="Button" parent="."]
+layout_mode = 0
+offset_left = 960.0
+offset_top = 280.0
+offset_right = 1220.0
+offset_bottom = 520.0
+flat = true
+text = ""
+
+[node name="WarTableZone" type="Button" parent="."]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 40.0
+offset_right = 860.0
+offset_bottom = 280.0
+flat = true
+text = ""
+
+[node name="NewRunButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 160.0
+offset_bottom = 60.0
+text = "New Run"
+
+[node name="ActiveUnitPanel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+offset_top = -100.0
+offset_bottom = 0.0
+
+[node name="AnimRect" type="TextureRect" parent="ActiveUnitPanel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 92.0
+offset_bottom = 96.0
+stretch_mode = 4
+expand_mode = 1
+visible = false
+
+[node name="NameLabel" type="Label" parent="ActiveUnitPanel"]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 10.0
+offset_right = 780.0
+offset_bottom = 46.0
+text = ""
+theme_override_font_sizes/font_size = 20
+visible = false
+
+[node name="ClassLabel" type="Label" parent="ActiveUnitPanel"]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 52.0
+offset_right = 780.0
+offset_bottom = 80.0
+text = ""
+theme_override_font_sizes/font_size = 14
+visible = false
+
+[node name="WeaponButton" type="Button" parent="ActiveUnitPanel"]
+layout_mode = 0
+offset_left = 800.0
+offset_top = 10.0
+offset_right = 960.0
+offset_bottom = 52.0
+text = "⚔  Weapon"
+theme_override_font_sizes/font_size = 15
+visible = false
+
+[node name="CardsButton" type="Button" parent="ActiveUnitPanel"]
+layout_mode = 0
+offset_left = 800.0
+offset_top = 58.0
+offset_right = 960.0
+offset_bottom = 100.0
+text = "🃏  Cards"
+theme_override_font_sizes/font_size = 15
+visible = false
+
+[node name="NoUnitLabel" type="Label" parent="ActiveUnitPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "No active unit  —  visit the Barracks to assign one"
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+visible = true

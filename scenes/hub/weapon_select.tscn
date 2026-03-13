@@ -1,0 +1,97 @@
+[gd_scene load_steps=3 format=3 uid="uid://weapon_select"]
+
+[ext_resource type="Script" path="res://scripts/hub/weapon_equip_screen.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/cavern/barracks.png" id="2_bg"]
+
+[node name="WeaponEquipScreen" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+stretch_mode = 6
+
+[node name="TitleLabel" type="Label" parent="."]
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 600.0
+offset_bottom = 56.0
+text = "Equip Weapon"
+theme_override_font_sizes/font_size = 28
+
+[node name="UnitLabel" type="Label" parent="."]
+offset_left = 40.0
+offset_top = 62.0
+offset_right = 700.0
+offset_bottom = 92.0
+text = ""
+theme_override_font_sizes/font_size = 16
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+offset_left = 30.0
+offset_top = 104.0
+offset_right = 860.0
+offset_bottom = 660.0
+
+[node name="WeaponGrid" type="GridContainer" parent="ScrollContainer"]
+size_flags_horizontal = 3
+columns = 5
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+
+[node name="DetailPanel" type="Panel" parent="."]
+offset_left = 880.0
+offset_top = 104.0
+offset_right = 1250.0
+offset_bottom = 480.0
+
+[node name="DetailName" type="Label" parent="DetailPanel"]
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 356.0
+offset_bottom = 50.0
+text = "Select a weapon"
+theme_override_font_sizes/font_size = 20
+
+[node name="DetailDesc" type="Label" parent="DetailPanel"]
+offset_left = 14.0
+offset_top = 58.0
+offset_right = 356.0
+offset_bottom = 200.0
+text = ""
+theme_override_font_sizes/font_size = 14
+autowrap_mode = 3
+
+[node name="DetailLocked" type="Label" parent="DetailPanel"]
+offset_left = 14.0
+offset_top = 208.0
+offset_right = 356.0
+offset_bottom = 260.0
+text = ""
+theme_override_font_sizes/font_size = 13
+visible = false
+
+[node name="EquipButton" type="Button" parent="."]
+offset_left = 880.0
+offset_top = 496.0
+offset_right = 1250.0
+offset_bottom = 546.0
+text = "Equip"
+theme_override_font_sizes/font_size = 17
+
+[node name="BackButton" type="Button" parent="."]
+offset_left = 880.0
+offset_top = 562.0
+offset_right = 1250.0
+offset_bottom = 612.0
+text = "← Back to Hub"
+theme_override_font_sizes/font_size = 15

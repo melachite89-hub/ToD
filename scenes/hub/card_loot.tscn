@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://card_loot"]
+
+[ext_resource type="Script" path="res://scripts/hub/card_loot.gd" id="1_script"]
+
+[node name="CardLoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.08, 0.06, 0.1, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 100.0
+offset_right = 980.0
+offset_bottom = 700.0
+
+[node name="HeaderLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Choose a Card"
+horizontal_alignment = 1
+
+[node name="CardGrid" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="SkipButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Skip"

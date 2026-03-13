@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://dapyyof4em4yi"]
+
+[ext_resource type="Script" uid="uid://dig1k08djq2cw" path="res://scripts/hub/destination_select.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dk08kg856sdud" path="res://assets/ui/faction_select_map_bg.png" id="2_bg"]
+
+[node name="DestinationSelect" type="Control" unique_id=395286825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2110802103]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+stretch_mode = 6
+
+[node name="AurensLightMarker" type="Button" parent="." unique_id=749576702]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 140.0
+offset_right = 660.0
+offset_bottom = 340.0
+flat = true
+
+[node name="DuskveilMarker" type="Button" parent="." unique_id=1681186189]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 60.0
+offset_right = 280.0
+offset_bottom = 260.0
+flat = true
+
+[node name="MirewoodMarker" type="Button" parent="." unique_id=61933488]
+layout_mode = 0
+offset_left = 840.0
+offset_top = 60.0
+offset_right = 1080.0
+offset_bottom = 260.0
+flat = true
+
+[node name="AshlandsMarker" type="Button" parent="." unique_id=1937849129]
+layout_mode = 0
+offset_left = 840.0
+offset_top = 420.0
+offset_right = 1080.0
+offset_bottom = 620.0
+flat = true
+
+[node name="MarkerLabels" type="Node" parent="." unique_id=1112991884]
+
+[node name="InfoPanel" type="PanelContainer" parent="." unique_id=2034544161]
+visible = false
+layout_mode = 0
+offset_left = 300.0
+offset_top = 640.0
+offset_right = 980.0
+offset_bottom = 710.0
+
+[node name="InfoLabel" type="Label" parent="InfoPanel" unique_id=1278326126]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="ConfirmButton" type="Button" parent="." unique_id=368619109]
+layout_mode = 0
+offset_left = 1000.0
+offset_top = 650.0
+offset_right = 1240.0
+offset_bottom = 700.0
+disabled = true
+text = "March"
+
+[node name="BackButton" type="Button" parent="." unique_id=1941461951]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 650.0
+offset_right = 200.0
+offset_bottom = 700.0
+text = "Back"
+
+[node name="ExploreButton" type="Button" parent="." unique_id=1938691124]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0

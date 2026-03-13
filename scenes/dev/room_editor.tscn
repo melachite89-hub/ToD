@@ -1,0 +1,151 @@
+[gd_scene load_steps=2 format=3 uid="uid://room_editor"]
+
+[ext_resource type="Script" path="res://scripts/dev/room_editor.gd" id="1_script"]
+
+[node name="RoomEditor" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.06, 0.06, 0.08, 1.0)
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 44.0
+
+[node name="TitleLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "  🏰  ROOM EDITOR"
+theme_override_font_sizes/font_size = 16
+vertical_alignment = 1
+
+[node name="VSplit" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 44.0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="TopRow" type="HSplitContainer" parent="VSplit"]
+layout_mode = 2
+size_flags_vertical = 3
+split_offset = 200
+
+[node name="LeftPanel" type="VBoxContainer" parent="VSplit/TopRow"]
+custom_minimum_size = Vector2(200, 0)
+
+[node name="RoomsHeader" type="Label" parent="VSplit/TopRow/LeftPanel"]
+layout_mode = 2
+text = "Rooms"
+theme_override_font_sizes/font_size = 13
+
+[node name="RoomList" type="ItemList" parent="VSplit/TopRow/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ModelsHeader" type="Label" parent="VSplit/TopRow/LeftPanel"]
+layout_mode = 2
+text = "Props (double-click to place)"
+theme_override_font_sizes/font_size = 13
+
+[node name="ModelList" type="ItemList" parent="VSplit/TopRow/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ViewportContainer" type="SubViewportContainer" parent="VSplit/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="VSplit/TopRow/ViewportContainer"]
+size = Vector2i(780, 560)
+
+[node name="Camera3D" type="Camera3D" parent="VSplit/TopRow/ViewportContainer/SubViewport"]
+position = Vector3(0, 12.0, 8.0)
+rotation_degrees = Vector3(-55, 0, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="VSplit/TopRow/ViewportContainer/SubViewport"]
+rotation_degrees = Vector3(-45, 30, 0)
+
+[node name="PropsRoot" type="Node3D" parent="VSplit/TopRow/ViewportContainer/SubViewport"]
+
+[node name="BoundaryMesh" type="MeshInstance3D" parent="VSplit/TopRow/ViewportContainer/SubViewport"]
+
+[node name="RightPanel" type="VBoxContainer" parent="VSplit/TopRow"]
+custom_minimum_size = Vector2(280, 0)
+
+[node name="PropHeader" type="Label" parent="VSplit/TopRow/RightPanel"]
+layout_mode = 2
+text = "Placed Props"
+theme_override_font_sizes/font_size = 14
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VSplit/TopRow/RightPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PropList" type="VBoxContainer" parent="VSplit/TopRow/RightPanel/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BottomBar" type="HBoxContainer" parent="VSplit"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+
+[node name="BackButton" type="Button" parent="VSplit/BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 0)
+text = "← Developer Hub"
+
+[node name="BoundaryRow" type="HBoxContainer" parent="VSplit/BottomBar"]
+layout_mode = 2
+
+[node name="BoundaryLabel" type="Label" parent="VSplit/BottomBar/BoundaryRow"]
+layout_mode = 2
+text = " Boundary  W:"
+vertical_alignment = 1
+
+[node name="BoundaryW" type="SpinBox" parent="VSplit/BottomBar/BoundaryRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(72, 0)
+min_value = 1.0
+max_value = 100.0
+value = 16.0
+
+[node name="BoundaryDLabel" type="Label" parent="VSplit/BottomBar/BoundaryRow"]
+layout_mode = 2
+text = "  D:"
+vertical_alignment = 1
+
+[node name="BoundaryD" type="SpinBox" parent="VSplit/BottomBar/BoundaryRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(72, 0)
+min_value = 1.0
+max_value = 100.0
+value = 8.0
+
+[node name="StatusLabel" type="Label" parent="VSplit/BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ready"
+vertical_alignment = 1
+
+[node name="ViewToggle" type="Button" parent="VSplit/BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(140, 0)
+text = "Player View"
+
+[node name="SaveButton" type="Button" parent="VSplit/BottomBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 0)
+text = "💾 Save"

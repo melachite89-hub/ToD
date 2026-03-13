@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://vj0i6wy0tjf4"
+path.s3tc="res://.godot/imported/farmland_node_model_tripo_image_ac12bfec-9dd6-4acb-9610-1c14776d82e6_0.jpg-3bb9c53652f122c0012aafae772a38ad.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "8575edd44b4c9d4c7c915f78690f7e6c"
+}
+
+[deps]
+
+source_file="res://assets/models/nodemap/farmland_node_model_tripo_image_ac12bfec-9dd6-4acb-9610-1c14776d82e6_0.jpg"
+dest_files=["res://.godot/imported/farmland_node_model_tripo_image_ac12bfec-9dd6-4acb-9610-1c14776d82e6_0.jpg-3bb9c53652f122c0012aafae772a38ad.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

@@ -1,0 +1,341 @@
+{
+	"animations": {
+		"attack": [
+			"Running",
+			"Charged_Slash"
+		],
+		"cheer": [
+			"Hit_Reaction_1",
+			"Shot_and_Fall_Backward"
+		],
+		"death": [
+			"Idle_8"
+		],
+		"dodge": [
+			"Sword_Parry_Backward_4"
+		],
+		"get_hit": [
+			"Head_Hold_in_Pain",
+			"Walking"
+		],
+		"idle": [
+			"Hop_with_Arms_Raised"
+		],
+		"low_hp": [
+			"Raise_Both_Hands_Cheer_Before_Match"
+		],
+		"walk": [
+			"Left_Hook_from_Guard"
+		]
+	},
+	"unit_id": "cavern/3d/brute_model",
+	"weapons": {
+		"axe": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"basic_claws": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				0.96,
+				1.0,
+				1.0
+			]
+		},
+		"basic_dagger": {
+			"bone": "",
+			"offset": [
+				-0.01,
+				0.0,
+				-0.00999999999999801
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				0.96
+			]
+		},
+		"basic_orb": {
+			"bone": "",
+			"offset": [
+				-0.01,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-1.0,
+				0.0
+			],
+			"scale": [
+				0.96,
+				1.0,
+				0.96
+			]
+		},
+		"basic_shield": {
+			"bone": "LeftHand",
+			"offset": [
+				7.29,
+				50.0,
+				-1.38
+			],
+			"rotation": [
+				1.0,
+				-150.0,
+				-190.0
+			],
+			"scale": [
+				0.86,
+				0.86,
+				0.86
+			]
+		},
+		"claws": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"dagger": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"knuckles": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"mace": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"orb": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"poison_dagger": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"shield": {
+			"bone": "RightHand",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"spear": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"staff": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"sword": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"tome": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"venom_fang": {
+			"bone": "",
+			"offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		}
+	},
+	"model_path": "res://assets/models/units/cavern/3d/brute_model.glb"
+}

@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://0axol0lld42g"
+path.s3tc="res://.godot/imported/iron_claws_tripo_image_ea45f42c-e751-4698-a34a-cbc300749480_1.jpg-696f73599a2010853e26f11bf2784aaf.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "b6c1c79c3bbc82ddc23690a36d686c2f"
+}
+
+[deps]
+
+source_file="res://assets/models/weapons/iron_claws_tripo_image_ea45f42c-e751-4698-a34a-cbc300749480_1.jpg"
+dest_files=["res://.godot/imported/iron_claws_tripo_image_ea45f42c-e751-4698-a34a-cbc300749480_1.jpg-696f73599a2010853e26f11bf2784aaf.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

@@ -1,0 +1,80 @@
+[gd_scene load_steps=3 format=3 uid="uid://node_map_3d"]
+
+[ext_resource type="Script" path="res://scripts/hub/node_map_3d.gd" id="1_script"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 3
+ambient_light_source = 2
+ambient_light_color = Color(0.8, 0.75, 0.65, 1)
+ambient_light_energy = 1.2
+
+[node name="NodeMap3D" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_1")
+
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="BgRect" type="TextureRect" parent="Background"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+stretch_mode = 6
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 8, 4)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.766, 0.643, 0, -0.643, 0.766, 0, 7, 10)
+fov = 55.0
+
+[node name="Floor" type="Node3D" parent="."]
+
+[node name="Nodes" type="Node3D" parent="."]
+
+[node name="Fog" type="Node3D" parent="."]
+
+[node name="UnitRoot" type="Node3D" parent="."]
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="MapLayer" type="Control" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 0
+
+[node name="Header" type="Label" parent="UI"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_right = 300.0
+offset_top = 12.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+text = "Destination"
+
+[node name="InfoPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 480.0
+offset_top = -80.0
+offset_bottom = -16.0
+visible = false
+
+[node name="InfoLabel" type="Label" parent="UI/InfoPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_font_sizes/font_size = 15
+text = ""

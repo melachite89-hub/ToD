@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Tomes of Dominion Final"
+run/main_scene="res://scenes/launch/launch_screen.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Enums="*res://scripts/autoload/enums.gd"
+CardLibrary="*res://scripts/autoload/card_library.gd"
+WeaponLibrary="*res://scripts/autoload/weapon_library.gd"
+RunState="*res://scripts/autoload/run_state.gd"
+RunManager="*res://scripts/autoload/run_manager.gd"
+NodeRun="*res://scripts/autoload/node_run.gd"
+CavernCursor="*res://scripts/autoload/cavern_cursor.gd"
+EnemyLibrary="*uid://c3igo83mfjfox"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/stretch/scale_mode="integer"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
